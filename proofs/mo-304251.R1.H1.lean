@@ -1,4 +1,5 @@
 import OMAReductions.R_mo_304251_R1
+import Mathlib.Tactic
 -- Step mo-304251.R1.H1: hypothesis H1 of reduction mo-304251.R1
 -- Credit: @ehsanmok
 -- For k = 2 and m = n + 4 the sum is (-1)^(n+6) * (x - 8 y + z) with x, y, z = C(n+7,7), C(n+8,7),
