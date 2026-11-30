@@ -6,10 +6,9 @@ import Mathlib
 -- t i = 1 if b (i+1)^2 - 4 b i b (i+2) is a square and t i = -1 otherwise; then s i = e i * b i gives
 -- s (i+1)^2 - 4 s i s (i+2) = b (i+1)^2 - 4 t i b i b (i+2), a square in both cases.
 
-open Classical
-
 namespace OMA.AMo514678H2
 
+open Classical in
 noncomputable def t (b : ℕ → ℤ) (i : ℕ) : ℤ :=
   if IsSquare (b (i + 1) ^ 2 - 4 * b i * b (i + 2)) then 1 else -1
 
