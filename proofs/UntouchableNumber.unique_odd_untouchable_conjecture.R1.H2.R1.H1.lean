@@ -7,6 +7,7 @@ import Mathlib.Tactic
 -- primes p < q with p + q = 2k; then sigma(pq) = (p + 1)(q + 1), so s(pq) = p + q + 1 = m.
 
 open ArithmeticFunction
+open scoped ArithmeticFunction.sigma
 
 namespace OMA.AUntouchH1
 
