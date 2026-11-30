@@ -69,11 +69,7 @@ theorem agree (g : ℕ → ℕ) (hg : OMA.S_oeis_a036685.IsGrundyFunction g) :
 
 end OMA.AA036685
 
-namespace OMA.R_oeis_a036685_R1
-
-theorem h1 : H1 := by
+theorem OMA.solution : OMA.R_oeis_a036685_R1.H1 := by
   intro g hg n hn
   rw [OMA.AA036685.agree g hg n hn, OMA.AA036685.zeros n (by omega)]
   simp [OMA.AA036685.Z]
-
-end OMA.R_oeis_a036685_R1
